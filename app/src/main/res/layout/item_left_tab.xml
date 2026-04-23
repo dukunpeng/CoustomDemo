@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:background="@android:color/transparent">
+
+    <!-- 左侧指示器 -->
+    <View
+        android:id="@+id/indicator"
+        android:layout_width="4dp"
+        android:layout_height="match_parent"
+        android:background="#4CAF50"
+        android:visibility="gone" />
+
+    <!-- 分类名称 -->
+    <TextView
+        android:id="@+id/categoryName"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingStart="12dp"
+        android:gravity="center_vertical"
+        android:textSize="14sp"
+        android:textColor="#808080" />
+
+</RelativeLayout>
